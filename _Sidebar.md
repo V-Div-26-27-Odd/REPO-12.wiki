@@ -4,3 +4,6 @@
 |------|------|---------|-----------|
 | 1 | Ashwini PS | 2258 | [@01fe26bev058-arch](https://github.com/01fe26bev058-arch) |
 | 2 | Srushti Hegade | 2259 | [@01fe26bev059-hash](https://github.com/01fe26bev059-hash) |
+| 3 | Ayesha | 2261 | 
+| 4 | Sarvajeet | 2254 | 
+| 5 | Riteesh | 2262 | 
