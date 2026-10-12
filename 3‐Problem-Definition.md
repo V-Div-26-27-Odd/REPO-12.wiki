@@ -23,3 +23,14 @@
 | 19 | Can I measure dimensions without touching the object? | Yes, directly from the reconstructed 3D model. |  | Yes |  |
 | 20 | Can it create a digital twin? | Yes, photographs are converted into a 3D digital representation. | Yes | Yes |  |
 | 21 | How is the model scaled? | Using a known reference distance or calibrated control points. |  | Yes | Yes |
+
+
+## 3.2 BASIC SURVEY AND REQUIREMENT
+
+| SL. NO. | Observation from Surveys | Requirements |
+|---------|--------------------------|--------------|
+| 01 | Cost of the System | The basic system should be developed within a budget of ₹5,000–₹15,000. |
+| 02 | Image Capture | The system should capture photographs of the object from multiple viewpoints using a smartphone or digital camera. |
+| 03 | Image Overlap | Approximately 70–80% overlap between adjacent photographs should be maintained for reliable 3D reconstruction. |
+| 04 | Model Accuracy | The system should generate an accurate 3D model with measurable dimensions using a known reference distance or calibration marker. |
+| 05 | User-Friendly Experience | The overall operation should be simple, allowing users to reconstruct 3D models, measure dimensions, and save the results easily. |
