@@ -34,3 +34,13 @@
 | 03 | Image Overlap | Approximately 70–80% overlap between adjacent photographs should be maintained for reliable 3D reconstruction. |
 | 04 | Model Accuracy | The system should generate an accurate 3D model with measurable dimensions using a known reference distance or calibration marker. |
 | 05 | User-Friendly Experience | The overall operation should be simple, allowing users to reconstruct 3D models, measure dimensions, and save the results easily. |
+
+## 3.3 IDENTIFYING CLIENT'S OBJECTIVE
+
+| SL. NO. | OBJECTIVE |
+|---------|-----------|
+| 01 | The system should generate a 3D model from photographs of a physical object. |
+| 02 | The system should be affordable and require minimal additional hardware. |
+| 03 | The system should provide a user-friendly interface for image processing and 3D reconstruction. |
+| 04 | The system should achieve accurate 3D reconstruction and dimensional measurement. |
+| 05 | The system should allow users to save, export, and compare 3D models for future reference. |
