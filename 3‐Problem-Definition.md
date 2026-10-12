@@ -44,3 +44,13 @@
 | 03 | The system should provide a user-friendly interface for image processing and 3D reconstruction. |
 | 04 | The system should achieve accurate 3D reconstruction and dimensional measurement. |
 | 05 | The system should allow users to save, export, and compare 3D models for future reference. |
+
+## 3.4 IDENTIFY CONSTRAINTS
+
+| SL. NO. | CONSTRAINTS |
+|---------|-------------|
+| 01 | The system should operate within the processing and storage limitations of the available computer. |
+| 02 | The basic system should be developed within the estimated budget of ₹5,000–₹15,000. |
+| 03 | The quality and accuracy of the 3D model depend on image resolution, lighting conditions, and sufficient image overlap. |
+| 04 | The system requires adequate computing resources and sufficient storage to process and save photographs and 3D models. |
+
