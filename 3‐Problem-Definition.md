@@ -54,3 +54,16 @@
 | 03 | The quality and accuracy of the 3D model depend on image resolution, lighting conditions, and sufficient image overlap. |
 | 04 | The system requires adequate computing resources and sufficient storage to process and save photographs and 3D models. |
 
+
+## 3.5 ESTABLISH FUNCTIONS
+
+| SL. NO. | FUNCTIONS |
+|---------|-----------|
+| 01 | Capture photographs of the object from multiple viewpoints using a smartphone or digital camera. |
+| 02 | Process the captured photographs to identify common features and matching points. |
+| 03 | Generate a 3D point cloud and reconstruct the object's surface as a 3D mesh. |
+| 04 | Measure distances and estimate dimensions or surface areas using the reconstructed 3D model. |
+| 05 | Save, export, and compare 3D models for digital documentation and future reference. |
+
+
+
