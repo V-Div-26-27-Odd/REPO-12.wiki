@@ -1,4 +1,7 @@
-# System Requirements and Functional Analysis
+NEED STATEMENT:
+Users need an affordable, user-friendly, and efficient photogrammetry system that converts photographs of physical objects into accurate 3D digital models for visualization, dimensional measurement, and documentation, using readily available devices with minimal additional equipment.
+
+1.1 QUESTION AND ANSWER 
 
 | No. | Questions | Answers | Objective | Function | Constraint |
 |-----|-----------|---------|-----------|----------|------------|
@@ -25,7 +28,7 @@
 | 21 | How is the model scaled? | Using a known reference distance or calibrated control points. |  | Yes | Yes |
 
 
-## 3.2 BASIC SURVEY AND REQUIREMENT
+## 1.2 BASIC SURVEY AND REQUIREMENT
 
 | SL. NO. | Observation from Surveys | Requirements |
 |---------|--------------------------|--------------|
@@ -35,7 +38,7 @@
 | 04 | Model Accuracy | The system should generate an accurate 3D model with measurable dimensions using a known reference distance or calibration marker. |
 | 05 | User-Friendly Experience | The overall operation should be simple, allowing users to reconstruct 3D models, measure dimensions, and save the results easily. |
 
-## 3.3 IDENTIFYING CLIENT'S OBJECTIVE
+## 1.3 IDENTIFYING CLIENT'S OBJECTIVE
 
 | SL. NO. | OBJECTIVE |
 |---------|-----------|
@@ -45,7 +48,12 @@
 | 04 | The system should achieve accurate 3D reconstruction and dimensional measurement. |
 | 05 | The system should allow users to save, export, and compare 3D models for future reference. |
 
-## 3.4 IDENTIFY CONSTRAINTS
+PROBLEM DEFINITION VERSION 1.1:-
+
+Design an affordable and user-friendly photogrammetry system that reconstructs a 3D model of a physical object from photographs captured using a smartphone or digital camera. The system should provide a simple image-processing workflow and generate a useful digital representation of the object.
+
+
+## 1.4 IDENTIFY CONSTRAINTS
 
 | SL. NO. | CONSTRAINTS |
 |---------|-------------|
@@ -54,8 +62,11 @@
 | 03 | The quality and accuracy of the 3D model depend on image resolution, lighting conditions, and sufficient image overlap. |
 | 04 | The system requires adequate computing resources and sufficient storage to process and save photographs and 3D models. |
 
+PROBLEM DEFINITION VERSION 1.2:-
+Design a photogrammetry system that generates a scaled 3D model from overlapping photographs of a physical object. The system should allow users to estimate the length, width, height and other supported dimensions using a known reference distance. The model should be sufficiently accurate for basic measurement and digital documentation, subject to image quality and calibration.
 
-## 3.5 ESTABLISH FUNCTIONS
+
+## 1.5 ESTABLISH FUNCTIONS
 
 | SL. NO. | FUNCTIONS |
 |---------|-----------|
@@ -64,6 +75,11 @@
 | 03 | Generate a 3D point cloud and reconstruct the object's surface as a 3D mesh. |
 | 04 | Measure distances and estimate dimensions or surface areas using the reconstructed 3D model. |
 | 05 | Save, export, and compare 3D models for digital documentation and future reference. |
+
+PROBLEM DEFINITION VERSION 1.3:-
+Design a low-cost, portable and student-friendly photogrammetry system that uses a smartphone or digital camera and suitable software to convert photographs into 3D models. The system should be easy to operate, require minimal additional hardware, support dimensional measurement when properly scaled, and allow users to save and export models for future reference. The design should consider processing time, image quality, reconstruction accuracy and available budget.
+
+
 
 
 
