@@ -1,8 +1,15 @@
 **VIRTUAL IMPLEMENTATION**
 ***
+6.1 3D PHOTOGRAMMETRY MODEL
+***
+<img width="1600" height="757" alt="MODEL FRONT" src="https://github.com/user-attachments/assets/152b4810-ea91-4296-a948-5f4e92bb9b16" />
+***
+<img width="1600" height="755" alt="MODEL TOP" src="https://github.com/user-attachments/assets/464030f9-7525-4379-90a9-4fd3c720d2f8" />
+***
+<img width="1600" height="751" alt="MODEL ISOMETRIC" src="https://github.com/user-attachments/assets/c7f4a1db-089f-411f-9d93-975bbd4f0556" />
+***
 
-
-6.1 2D SKETCHES OF ALL PARTS 
+6.2 2D SKETCHES OF ALL PARTS 
 ***
 <img width="897" height="1280" alt="WhatsApp Image 2026-11-12 at 10 04 11 AM" src="https://github.com/user-attachments/assets/e8b623d8-60b4-4416-b3d5-f4beeff8b954" />
 
