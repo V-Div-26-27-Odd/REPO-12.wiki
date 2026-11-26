@@ -1,4 +1,5 @@
 NEED STATEMENT:
+
 Users need an affordable, user-friendly, and efficient photogrammetry system that converts photographs of physical objects into accurate 3D digital models for visualization, dimensional measurement, and documentation, using readily available devices with minimal additional equipment.
 
 1.1 QUESTION AND ANSWER 
